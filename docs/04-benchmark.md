@@ -46,7 +46,7 @@
 
 输出：每个请求的 TTFT、ITL、输出 tokens、总时长，以及汇总的 p50/p95/p99。
 
-**注意**：这是轻量自测脚本，用于快速对照与回归；正式报告建议用 [vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks)、[GuideLLM](https://github.com/neuralmagic/guidellm) 或 [llmperf](https://github.com/ray-project/llmperf)，它们能更好地控制到达过程与统计口径。
+**注意**：这是轻量自测脚本，用于快速对照与回归；正式报告建议用 [vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks) 或 [GuideLLM](https://github.com/vllm-project/guidellm)（仓库已从 neuralmagic 转到 vLLM），它们能更好地控制到达过程与统计口径。[llmperf](https://github.com/ray-project/llmperf) 自 2024-12 起归档，只作历史对照。
 
 ---
 

@@ -34,7 +34,7 @@ prompt ──tokenize──▶ [排队] ──▶ prefill（并行算全序列�
 | **Chunked prefill** | 长 prompt 切片，避免阻塞 decode | [Sarathi-Serve](https://arxiv.org/abs/2403.02310)；vLLM/SGLang scheduler |
 | **Prefix caching / RadixAttention** | 相同前缀只算一次 | [SGLang 论文](https://arxiv.org/abs/2312.07104)；mini-sglang 的 RadixCache |
 | **PD 分离** | prefill 与 decode 分机部署，各自扩缩容 | [DistServe](https://arxiv.org/abs/2401.09670)、[Mooncake](https://arxiv.org/abs/2407.00079) |
-| **投机解码** | 小模型起草、大模型校验，多出 token | [Speculative Decoding](https://arxiv.org/abs/2211.17192)、[EAGLE](https://arxiv.org/abs/2401.15077)；SGLang 有完整实现 |
+| **投机解码** | 小模型起草、大模型校验，多出 token | [Speculative Decoding](https://arxiv.org/abs/2211.17192)、[EAGLE](https://arxiv.org/abs/2401.15077)、[EAGLE-3](https://arxiv.org/abs/2503.01840)；SGLang / vLLM 都有实现 |
 | **量化** | 降权重/KV 位宽，省带宽和显存 | [AWQ](https://arxiv.org/abs/2306.00978)/[GPTQ](https://arxiv.org/abs/2210.17323)/[SmoothQuant](https://arxiv.org/abs/2211.10438)；Model-Optimizer |
 | **并行（TP/PP/EP）** | 单卡放不下时切分 | vLLM/SGLang 分布式执行器；Megatron 文档（训练侧同源） |
 | **KV 复用/卸载** | 跨请求、跨实例复用；显存不够落 CPU/SSD | [LMCache](https://github.com/LMCache/LMCache) |

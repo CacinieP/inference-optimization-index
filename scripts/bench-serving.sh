@@ -7,7 +7,7 @@
 #       --model Qwen2.5-7B-Instruct --requests 20 --concurrency 4 --max-tokens 128
 #
 # 说明:
-#   - 这是自测/回归用的轻量脚本，正式压测请用 vLLM benchmarks / GuideLLM / llmperf。
+#   - 这是自测/回归用的轻量脚本，正式压测请用 vLLM benchmarks / GuideLLM。llmperf 自 2024-12 起归档。
 #   - 结果会打印每请求明细与 p50/p95/p99 汇总；如需 CSV 用 --csv results/out.csv。
 set -euo pipefail
 
