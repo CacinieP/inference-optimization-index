@@ -17,7 +17,7 @@
 ### W2–W3 · 把引擎跑起来并压出拐点
 
 - **任务**：同一模型分别部署 vLLM 与 SGLang；开环扫描 QPS 与闭环扫描并发；记录 TTFT/ITL/吞吐/显存
-- **资料**：[vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks)、[GuideLLM](https://github.com/neuralmagic/guidellm)、本仓 [scripts/bench-serving.sh](../scripts/bench-serving.sh)
+- **资料**：[vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks)、[GuideLLM](https://github.com/vllm-project/guidellm)、本仓 [scripts/bench-serving.sh](../scripts/bench-serving.sh)
 - **产出**：双引擎对比表 + 一张「并发 → 吞吐/延迟」曲线
 - **验收**：能找到吞吐饱和点，并说清瓶颈是算力、带宽还是调度
 
@@ -36,7 +36,7 @@
 
 ### W7 · 投机解码
 
-- **任务**：接入 EAGLE 或 Medusa（SGLang/vLLM 都有实现），测接受率 α、加速比与额外显存
+- **任务**：接入 EAGLE-3 或 Medusa（SGLang/vLLM 都有实现），测接受率 α、加速比与额外显存
 - **产出**：加速比 vs α 曲线，附「什么负载不适合投机」的结论
 - **验收**：能解释投机解码的收益边界（低 batch 高延迟场景）
 

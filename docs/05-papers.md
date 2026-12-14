@@ -1,4 +1,4 @@
-# 论文主线（14 篇）
+# 论文主线（15 篇）
 
 > 读法建议：**先综述建坐标系，再按「你手上的瓶颈」挑 1–2 篇精读，其余只读摘要与系统设计章节。**
 > 每篇都标了「一句话贡献」和「该看哪」，避免从头读到尾的时间黑洞。
@@ -12,7 +12,7 @@
 | ① 建坐标系（1 天） | 综述 2404.14294 | 知道优化手段分几类：数据级 / 模型级 / 系统级 |
 | ② 系统主线（1 周） | PagedAttention → Sarathi-Serve → DistServe → Mooncake | 理解调度、显存、部署拓扑这条主线 |
 | ③ 压缩主线（1 周） | SmoothQuant → AWQ → GPTQ | 知道每种量化的适用边界 |
-| ④ 加速主线（3 天） | Speculative Decoding → Medusa → EAGLE | 理解「用算力换延迟」的家族 |
+| ④ 加速主线（3–4 天） | Speculative Decoding → Medusa → EAGLE → EAGLE-3 | 理解「用算力换延迟」的家族；工程上优先看 EAGLE-3 |
 | ⑤ 内核与架构（按需） | FlashAttention、SGLang、DeepSeek-V2 | 内核优化、前缀复用、MLA 架构 |
 
 ---
@@ -53,7 +53,8 @@
 |---|---|---|
 | [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) | 小模型起草 + 大模型并行校验，输出分布严格不变 | §2 算法与接受率；收益公式与 α 的关系 |
 | [Medusa](https://arxiv.org/abs/2401.10774) | 在模型上加多个解码头并行预测后续 token，用树形注意力校验 | §3 训练与树形验证 |
-| [EAGLE](https://arxiv.org/abs/2401.15077) | 在特征层（而非 token 层）做投机，接受率更高 | §3 特征级起草；工程落地最常用的方案之一 |
+| [EAGLE](https://arxiv.org/abs/2401.15077) | 在特征层（而非 token 层）做投机，接受率高于 vanilla 投机解码 | §3 特征级起草；后继是下面的 EAGLE-3 |
+| [EAGLE-3](https://arxiv.org/abs/2503.01840) | 去掉特征预测、改为直接预测 token，并融合低/中/高层特征。论文报告最高约 6.5×，相对 EAGLE-2 约 1.4× | 起草阶段（图 5）与 training-time test；代码在 [SafeAILab/EAGLE](https://github.com/SafeAILab/EAGLE) |
 
 ---
 

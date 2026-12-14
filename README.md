@@ -5,7 +5,7 @@
 **LLM 服务端推理 · 端侧与通用模型推理**：仓库、书籍、课程、论文 —— 链接逐条实测可访问
 
 [![License: MIT](https://img.shields.io/badge/LICENSE-MIT-14262b?style=flat-square)](./LICENSE)
-[![Links](https://img.shields.io/badge/LINKS-CHECKED%202026--10--25-69c8bd?style=flat-square)](./scripts/check-links.py)
+[![Links](https://img.shields.io/badge/LINKS-CHECKED%202026--12--14-69c8bd?style=flat-square)](./scripts/check-links.py)
 [![PRs](https://img.shields.io/badge/PRs-WELCOME-e9795f?style=flat-square)](./CONTRIBUTING.md)
 [![links](https://github.com/CacinieP/inference-optimization-index/actions/workflows/links.yml/badge.svg)](https://github.com/CacinieP/inference-optimization-index/actions/workflows/links.yml)
 
@@ -33,7 +33,7 @@
 - [二、端侧与通用模型推理](#二端侧与通用模型推理)
 - [三、书](#三书)
 - [四、课程](#四课程)
-- [五、论文主线](#五论文主线14-篇)
+- [五、论文主线](#五论文主线15-篇)
 - [六、落地计划](#六落地计划)
 - [七、指标与压测](#七指标与压测)
 - [技术地图（docs/）](#技术地图docs)
@@ -47,46 +47,47 @@
 
 | 资源 | 规模 | 为什么看 |
 |---|---|---|
-| [patchy631/time-to-first-token](https://github.com/patchy631/time-to-first-token) | ★ 1.0k | **10 周 × 每天 30 分钟**的推理服务路线图，含 vLLM/SGLang/量化/投机解码的周计划与实验 |
+| [patchy631/time-to-first-token](https://github.com/patchy631/time-to-first-token) | ★ 1.3k | **10 周 × 每天 30 分钟**的推理服务路线图，含 vLLM/SGLang/量化/投机解码的周计划与实验 |
 | [amitshekhariitbhu/llm-internals](https://github.com/amitshekhariitbhu/llm-internals) | ★ 1.8k | 从 tokenization → attention → 推理优化逐级推进，解释最不绕 |
-| [wdndev/llm_interview_note](https://github.com/wdndev/llm_interview_note) | ★ 15.3k | 中文面试笔记，推理优化章节完整，适合当速查手册 |
-| [Infrasys-AI/AISystem](https://github.com/Infrasys-AI/AISystem) | ★ 18.0k | 中文 AI 全栈：AI 芯片 → 编译器 → 推理框架 → 训练框架，建立「系统视角」必读 |
-| [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | ★ 5.5k | 论文 + 代码清单，按技术点按图索骥 |
-| [cypggs/llm-inference-mastery](https://github.com/cypggs/llm-inference-mastery) | ★ 4 | 中文十周实机笔记：手算 KV Cache 容量再与 vLLM 实测对比，工程直觉很好 |
+| [wdndev/llm_interview_note](https://github.com/wdndev/llm_interview_note) | ★ 15.5k | 中文面试笔记，推理优化章节完整，适合当速查手册 |
+| [Infrasys-AI/AISystem](https://github.com/Infrasys-AI/AISystem) | ★ 18.3k | 中文 AI 全栈：AI 芯片 → 编译器 → 推理框架 → 训练框架，建立「系统视角」必读 |
+| [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | ★ 5.6k | 论文 + 代码清单，按技术点按图索骥 |
+| [cypggs/llm-inference-mastery](https://github.com/cypggs/llm-inference-mastery) | ★ 13 | 中文十周实机笔记：手算 KV Cache 容量再与 vLLM 实测对比，工程直觉很好 |
 | [depixels/Advanced-LLM-Systems-Learning](https://github.com/depixels/Advanced-LLM-Systems-Learning) | ★ 16 | 训练/推理/RLHF 的系统学习框架 + 节奏表 |
 
 ### B. 从零手写一个引擎（性价比最高的一步）
 
 | 资源 | 规模 | 为什么看 |
 |---|---|---|
-| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | ★ 16.1k | **首选**。千行级复现 vLLM 核心：PagedAttention、连续批处理、KV 管理。读完能讲清调度器 |
-| [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | ★ 5.4k | 官方精简版 SGLang：RadixCache、chunked prefill、overlap 调度 |
-| [karpathy/llm.c](https://github.com/karpathy/llm.c) | ★ 31.2k | 纯 C/CUDA 跑 LLM，看清算子层现实 |
-| [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | ★ 23.3k | 编译路线（TVM 系），换硬件后端时的正解 |
-| [tinygrad/tinygrad](https://github.com/tinygrad/tinygrad) | ★ 33.8k | 极简框架 + 自研编译器，理解「图 → kernel」链路 |
+| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | ★ 16.8k | **首选**。千行级复现 vLLM 核心：PagedAttention、连续批处理、KV 管理。读完能讲清调度器 |
+| [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | ★ 5.8k | 官方精简版 SGLang：RadixCache、chunked prefill、overlap 调度 |
+| [karpathy/llm.c](https://github.com/karpathy/llm.c) | ★ 31.7k | 纯 C/CUDA 跑 LLM，看清算子层现实 |
+| [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | ★ 23.4k | 编译路线（TVM 系），换硬件后端时的正解 |
+| [tinygrad/tinygrad](https://github.com/tinygrad/tinygrad) | ★ 34.2k | 极简框架 + 自研编译器，理解「图 → kernel」链路 |
 
 ### C. 生产引擎与内核（第 3 个月起读源码）
 
 | 项目 | 规模 | 定位 |
 |---|---|---|
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 95.4k | 事实标准。PagedAttention + 连续批处理，生态最全 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | ★ 38.1k | RadixAttention 前缀复用 + 结构化输出，高并发场景常更快 |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | ★ 14.9k | NVIDIA 官方：kernel 融合 + in-flight batching，GPU 上极限性能 |
-| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | ★ 8.1k | 国产模型适配好，量化+服务一体化（TurboMind） |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 132k | CPU/Metal/边缘事实标准，GGUF 生态源头 |
-| [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers) | ★ 19.6k | 异构（CPU+GPU）推理与 MoE 优化，单机跑大模型 |
-| [LMCache/LMCache](https://github.com/LMCache/LMCache) | ★ 12.2k | KV Cache 跨请求/跨实例复用，长上下文降本关键 |
-| [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | ★ 6.8k | 服务场景的 attention/kernel 库，读懂 decode 阶段优化 |
-| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | ★ 25.2k | IO-aware attention 的源头实现 |
-| [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | ★ 5.4k | 量化/蒸馏/剪枝/NAS 一站式工具箱 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 98.8k | 事实标准。PagedAttention + 连续批处理，生态最全 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | ★ 39.8k | RadixAttention 前缀复用 + 结构化输出，高并发场景常更快。2026-12-04 发布 v1.0（兼容性规则、Rust router） |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | ★ 15.3k | NVIDIA 官方：kernel 融合 + in-flight batching，GPU 上极限性能 |
+| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | ★ 8.2k | 国产模型适配好，量化+服务一体化（TurboMind） |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 139k | CPU/Metal/边缘事实标准，GGUF 生态源头 |
+| [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers) | ★ 19.8k | 异构（CPU+GPU）推理与 MoE 优化，单机跑大模型 |
+| [LMCache/LMCache](https://github.com/LMCache/LMCache) | ★ 12.6k | KV Cache 跨请求/跨实例复用，长上下文降本关键 |
+| [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | ★ 7.1k | 服务场景的 attention/kernel 库，读懂 decode 阶段优化 |
+| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | ★ 25.4k | IO-aware attention 的源头实现 |
+| [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) | ★ 13.4k | DeepSeek MLA 的 decode kernel。论文里的低秩 KV，到这里看实际怎么算 |
+| [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | ★ 5.8k | 量化/蒸馏/剪枝/NAS 一站式工具箱 |
 
 ### D. 底层功力（CUDA 与编译，决定上限）
 
 | 资源 | 规模 | 为什么看 |
 |---|---|---|
-| [srush/GPU-Puzzles](https://github.com/srush/GPU-Puzzles) | ★ 12.6k | 用解谜学 CUDA 思维（线程/共享内存/归约），一晚上入门 |
-| [BBuf/how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) | ★ 3.3k | 中文 CUDA 算子优化合集（含 FlashAttention、reduce、gemm 拆解） |
-| [triton-lang/triton](https://github.com/triton-lang/triton) | ★ 高 | 用 Python DSL 写 kernel，工业界写自定义算子的主流方式 |
+| [srush/GPU-Puzzles](https://github.com/srush/GPU-Puzzles) | ★ 12.7k | 用解谜学 CUDA 思维（线程/共享内存/归约），一晚上入门 |
+| [BBuf/how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) | ★ 3.4k | 中文 CUDA 算子优化合集（含 FlashAttention、reduce、gemm 拆解） |
+| [triton-lang/triton](https://github.com/triton-lang/triton) | ★ 20.7k | 用 Python DSL 写 kernel，工业界写自定义算子的主流方式 |
 
 ---
 
@@ -107,14 +108,14 @@
 
 | 框架 | 平台 | 规模 | 一句话 |
 |---|---|---|---|
-| [pytorch/executorch](https://github.com/pytorch/executorch) | 移动/嵌入式 | ★ 5.1k | PyTorch 官方端侧路线，`.pte` 格式 + 后端委托 |
-| [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) | Android/嵌入式 | ★ 3.5k | TensorFlow Lite 后继者，Android NNAPI/GPU delegate |
-| [apple/coremltools](https://github.com/apple/coremltools) | Apple 设备 | ★ 5.4k | 转 Core ML，吃 ANE；配 [Core ML 文档](https://developer.apple.com/documentation/coreml) |
-| [alibaba/MNN](https://github.com/alibaba/MNN) | 移动/边缘 | ★ 16.3k | 阿里出品，端侧 LLM/多模态落地多 |
-| [Tencent/ncnn](https://github.com/Tencent/ncnn) | 移动 | ★ 24.0k | 极致轻量，手机端 CV 经典选择 |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | Intel CPU/GPU/NPU | ★ 11.1k | x86 与 Intel 加速卡部署首选 |
-| [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm) | 浏览器 | ★ 19.3k | WebGPU 跑 LLM，编译到 WASM/WebGPU |
-| [microsoft/BitNet](https://github.com/microsoft/BitNet) | 边缘/CPU | ★ 41.2k | 1-bit LLM 专用推理框架 |
+| [pytorch/executorch](https://github.com/pytorch/executorch) | 移动/嵌入式 | ★ 5.2k | PyTorch 官方端侧路线，`.pte` 格式 + 后端委托 |
+| [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) | Android/嵌入式 | ★ 3.7k | TensorFlow Lite 后继者，Android NNAPI/GPU delegate |
+| [apple/coremltools](https://github.com/apple/coremltools) | Apple 设备 | ★ 5.5k | 转 Core ML，吃 ANE；配 [Core ML 文档](https://developer.apple.com/documentation/coreml) |
+| [alibaba/MNN](https://github.com/alibaba/MNN) | 移动/边缘 | ★ 16.8k | 阿里出品，端侧 LLM/多模态落地多 |
+| [Tencent/ncnn](https://github.com/Tencent/ncnn) | 移动 | ★ 24.2k | 极致轻量，手机端 CV 经典选择 |
+| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | Intel CPU/GPU/NPU | ★ 13.9k | x86 与 Intel 加速卡部署首选 |
+| [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm) | 浏览器 | ★ 19.5k | WebGPU 跑 LLM，编译到 WASM/WebGPU |
+| [microsoft/BitNet](https://github.com/microsoft/BitNet) | 边缘/CPU | ★ 42.9k | 1-bit LLM 专用推理框架 |
 | [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer) | 本地/单卡 | ★ 9.9k | 稀疏激活 + 热专家缓存，端侧提速思路经典 |
 
 ### 2.3 压缩与量化工具
@@ -123,7 +124,7 @@
 |---|---|---|
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | ★ 2.7k | INT8/FP8/INT4/MXFP4/NVFP4 量化 + 稀疏，CPU 侧最全 |
 | [openvinotoolkit/nncf](https://github.com/openvinotoolkit/nncf) | ★ 1.2k | OpenVINO 配套压缩框架，PTQ/QAT 流程清晰 |
-| [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | ★ 5.4k | GPU 侧量化/蒸馏/剪枝统一入口 |
+| [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | ★ 5.8k | GPU 侧量化/蒸馏/剪枝统一入口 |
 
 > 量化格式速记：**GGUF**（分发/CPU）· **AWQ / GPTQ**（GPU 权重仅量化）· **SmoothQuant**（W8A8）· **FP8 / MXFP4 / NVFP4**（新硬件）· **1-bit（BitNet）**（极端压缩）。详见 [docs/03-edge-and-general.md](docs/03-edge-and-general.md)。
 
@@ -183,7 +184,7 @@
 
 ---
 
-## 五、论文主线（14 篇）
+## 五、论文主线（15 篇）
 
 | 主题 | 论文 |
 |---|---|
@@ -191,7 +192,7 @@
 | KV 管理与调度 | [PagedAttention / vLLM](https://arxiv.org/abs/2309.06180)、[Sarathi-Serve](https://arxiv.org/abs/2403.02310)、[DistServe](https://arxiv.org/abs/2401.09670) |
 | Attention 内核 | [FlashAttention](https://arxiv.org/abs/2205.14135) |
 | 量化 | [SmoothQuant](https://arxiv.org/abs/2211.10438)、[AWQ](https://arxiv.org/abs/2306.00978)、[GPTQ](https://arxiv.org/abs/2210.17323) |
-| 投机解码 | [Speculative Decoding](https://arxiv.org/abs/2211.17192)、[Medusa](https://arxiv.org/abs/2401.10774)、[EAGLE](https://arxiv.org/abs/2401.15077) |
+| 投机解码 | [Speculative Decoding](https://arxiv.org/abs/2211.17192)、[Medusa](https://arxiv.org/abs/2401.10774)、[EAGLE](https://arxiv.org/abs/2401.15077)、[EAGLE-3](https://arxiv.org/abs/2503.01840) |
 | 前缀复用 | [SGLang / RadixAttention](https://arxiv.org/abs/2312.07104) |
 | 架构与集群 | [DeepSeek-V2 (MLA)](https://arxiv.org/abs/2405.04434)、[Mooncake](https://arxiv.org/abs/2407.00079) |
 
@@ -211,7 +212,7 @@
 | 2–3 | 同模型部署 vLLM / SGLang，压测扫描并发 | 双引擎对比表 + 系统拐点 |
 | 4–5 | 精读 nano-vllm，手写 paged KV + 连续批处理 | 可用小引擎 + 性能数字 |
 | 6 | AWQ/GPTQ/SmoothQuant 精度-延迟对照 | 曲线图 |
-| 7 | EAGLE/Medusa 接入，测接受率与加速比 | 加速报告 |
+| 7 | EAGLE-3/Medusa 接入，测接受率与加速比 | 加速报告 |
 | 8 | 选型总结 | 可直接当面试材料 |
 
 **B 轨 · 端侧**
@@ -238,7 +239,7 @@
 | **Goodput** | 满足 SLA 的有效吞吐 | **真正该优化的目标** |
 | **KV 命中率 / 显存水位** | 前缀缓存效率与 OOM 风险 | 稳定性 |
 
-- 压测工具：[vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks)、[llmperf](https://github.com/ray-project/llmperf)、[GuideLLM](https://github.com/neuralmagic/guidellm)、[NVIDIA NIM benchmarking](https://docs.nvidia.com/nim/benchmarking/llm/latest/index.html)
+- 压测工具：[vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks)、[GuideLLM](https://github.com/vllm-project/guidellm)（仓库已从 neuralmagic 转到 vLLM）、[NVIDIA NIM benchmarking](https://docs.nvidia.com/nim/benchmarking/llm/latest/index.html)。[llmperf](https://github.com/ray-project/llmperf) 自 2024-12 起归档，只作历史对照
 - 本仓脚本：[scripts/bench-serving.sh](scripts/bench-serving.sh)（无依赖，直接打 OpenAI 兼容端点，输出 TTFT/ITL/吞吐）
 - 方法、坑与判读：见 [docs/04-benchmark.md](docs/04-benchmark.md)
 
@@ -265,7 +266,7 @@
 
 ## 数据时效
 
-- 星标与链接状态：**2026-10-25** 抓取，之后会漂移，属正常；
+- 星标与链接状态：**2026-12-14** 抓取（GitHub API 星标；外链用 `scripts/check-links.py`），之后会漂移，属正常；
 - 书目信息以出版社/作者页面为准；框架版本请以官方发布为准。
 
 ---

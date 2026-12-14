@@ -5,11 +5,11 @@ A curated, link-verified index for learning **LLM inference optimization** — o
 - **Serving**: vLLM / SGLang / TensorRT-LLM / LMDeploy, KV cache, scheduling, quantization, speculative decoding
 - **Edge & general**: TensorRT, ONNX Runtime, TVM/MLC, GGUF + llama.cpp, ExecuTorch, LiteRT, Core ML, MNN, OpenVINO, WebLLM
 - **Books & courses**: MIT `efficientml.ai`, `mlsysbook.ai`, CMU 11-868, MLC courses, and Chinese titles on vLLM/SGLang
-- **Papers**: 14 verified arXiv entries in a recommended reading order
+- **Papers**: 15 verified arXiv entries in a recommended reading order
 - **Plans**: two 8-week tracks (serving / edge) with weekly deliverables and acceptance criteria
 - **Benchmarking**: metric definitions, methodology, pitfalls, and a dependency-free load-test script
 
-![Links checked](https://img.shields.io/badge/LINKS-CHECKED%202026--10--25-69c8bd?style=flat-square)
+![Links checked](https://img.shields.io/badge/LINKS-CHECKED%202026--12--14-69c8bd?style=flat-square)
 ![License](https://img.shields.io/badge/LICENSE-MIT-14262b?style=flat-square)
 
 > The main index is written in Chinese: **[README.md](./README.md)**.
